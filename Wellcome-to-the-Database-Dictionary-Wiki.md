@@ -25,7 +25,7 @@ Choose (write) the right "Tag" for the Extended Properties comments
 ### Generate...
 ![2024-08-11_15h31_37](https://github.com/user-attachments/assets/7b7bee60-65d4-46e9-8552-70e8bf922276)
 
-The file will be saved in your "Documents" folder as "ModeloDeDato_<DatabaseName>.html
+The file will be saved in your "Documents" folder as "ModeloDeDato_\<DatabaseName\>.html
 
 ### This is the Output Style
 
